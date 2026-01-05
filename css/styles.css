@@ -1,0 +1,38 @@
+ol {
+    background-color: aqua;
+    font-family: cursive;
+    font-size: small;
+}
+.bot{
+    background-color: mediumaquamarine;
+    border: 10px dashed black;
+    margin: 15px;
+    padding: 2px;
+    width: 1400px;
+    border-radius: 2% 2% 2% 2%;
+    box-shadow: 20px 10px 10px gray;
+}
+*{
+    font-weight: bold;
+}
+#id{
+    text-align: center;
+    font-style: oblique;
+    background-image: url(klopp.jpg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto;
+}
+#p9{
+    visibility: hidden;
+}
+#li{
+    display: none;
+}
+button{
+    display: inline-block;
+}
+#err{
+    display: block;
+    display: inline;
+}
